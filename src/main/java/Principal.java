@@ -8,7 +8,7 @@ public class Principal {
         System.out.println("digite sua idade!");
         int idade = scanner .nextInt();
         
-        if (idade >= 18){
+        if (idade >= 18){   
             System.out.println("Você PODE VOTAR");
         }else{ 
             System.out.println("Você Não pode VOTAR");
